@@ -1,0 +1,42 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- 打包 / 构建 ----
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- 测试 / 类型检查 ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- 数据 / 模型产物（体积大，不入库）----
+data/
+*.csv
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.h5
+
+# ---- 编辑器 / 系统 ----
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
